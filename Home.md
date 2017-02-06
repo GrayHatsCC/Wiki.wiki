@@ -1,6 +1,6 @@
-Welcome to the Wiki!
+#Welcome to the Wiki!
 
-Coming soon:
+##Coming soon:
 
 -First Meeting (Bootable USB documentation)
 -Wifi Hacking
