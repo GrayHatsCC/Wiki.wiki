@@ -8,3 +8,14 @@ https://www.kali.org/downloads/
 The USB, Once it has Kali Linux burned onto it, will act as a portable hard drive. Plug it into any computer and enter into bios and select to boot of the USB instead of the current hard drive. You may have to change the boot order around (remember to change it back). When you boot into the USB if you try to save something it will be saved in RAM and not on the hard drive. You will need to enable persistence to actually store something on the USB. (https://docs.kali.org/kali-dojo/03-kali-linux-usb-persistence-encryption)
 
 ## Action
+And so we begin...
+
+### Steps
+1. Download Kali ISO image
+2. Check hash
+3. Insert USB into computer and find drive label
+4. check drive label
+5. Check drive label again
+6. If you write to the wrong drive you could nuke your OS
+7. Write to the drive
+8. Test
