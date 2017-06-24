@@ -19,3 +19,12 @@ And so we begin...
 6. If you write to the wrong drive you could nuke your OS
 7. Write to the drive
 8. Test
+
+## Verifying Hash
+Verify the hash of a file is a mathmatical way to prove that the downloaded file was not tampered with in transit, is corrupt or simply the wrong file.
+We do this by performing a hashing algorithm on the file. The hashing algorithm program will spit out a value like so: `d2a84f4b8b650937ec8f73cd8be2c74add5a911ba64df27458ed8229da804a26`
+We can then match this with the string of alpha numeric numbers that was provided by the publisher(). If they match then we know that the file we downloaded was the file that the publisher intended for us to receive. If it was different, malware could have been injected into the file in transit or it could be corrupt or the wrong file. There are several caveots that we need to watch out for. The first is that (like blah) there are different hashing algorithms that can be used. Here are some to name a few:
+* md5
+* sha1
+* sha256
+* sha512
