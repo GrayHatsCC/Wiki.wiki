@@ -49,3 +49,7 @@ For linux execute the command: `lsblk`
 There are drive and there are partitions. The partition(s) will be branching off from the drive and will have an additional number associated with them. We are looking for the the USB drive, not partition. Look for the one that is around the size of your USB.
 Do not execute, but type the command `dd if={the kali iso} of=/dev/{the drive name}`
 **Check to make sure your selected drive is the USB. If not say bye bye to your operating system**
+
+## Windows
+
+For Windows there are many tools you can use for this process. See rufus: https://rufus.akeo.ie/
