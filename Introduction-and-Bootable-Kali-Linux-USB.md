@@ -22,7 +22,9 @@ And so we begin...
 
 ## Verifying Hash
 Verify the hash of a file is a mathmatical way to prove that the downloaded file was not tampered with in transit, is corrupt or simply the wrong file.
-We do this by performing a hashing algorithm on the file. The hashing algorithm program will spit out a value like so: `d2a84f4b8b650937ec8f73cd8be2c74add5a911ba64df27458ed8229da804a26`
+We do this by performing a hashing algorithm on the file. The hashing algorithm program will spit out a value like so: 
+`d2a84f4b8b650937ec8f73cd8be2c74add5a911ba64df27458ed8229da804a26`
+
 We can then match this with the string of alpha numeric numbers that was provided by the publisher(). If they match then we know that the file we downloaded was the file that the publisher intended for us to receive. If it was different, malware could have been injected into the file in transit or it could be corrupt or the wrong file. There are several caveots that we need to watch out for. The first is that (like blah) there are different hashing algorithms that can be used. Here are some to name a few:
 * md5
 * sha1
@@ -47,7 +49,9 @@ If the hashes match. Yay! If they don't delete the file and nuke your computer. 
 For the next step, insert the USB into the computer.
 For linux execute the command: `lsblk`
 There are drive and there are partitions. The partition(s) will be branching off from the drive and will have an additional number associated with them. We are looking for the the USB drive, not partition. Look for the one that is around the size of your USB.
-Do not execute, but type the command `dd if={the kali iso} of=/dev/{the drive name}`
+**Do not execute**, but type the command 
+`dd if={the kali iso} of=/dev/{the drive name}`
+
 **Check to make sure your selected drive is the USB. If not say bye bye to your operating system**
 
 ## Windows
