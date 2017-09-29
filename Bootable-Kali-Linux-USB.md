@@ -24,17 +24,17 @@ And so we begin...
 8. Test
 
 ## Verifying Hash
-Verify the hash of a file is a mathmatical way to prove that the downloaded file was not tampered with in transit, is corrupt or simply the wrong file.
+Verifying the hash of a file is a mathematical way to prove that the downloaded file was not tampered with in transit, is corrupt or simply the wrong file.
 We do this by performing a hashing algorithm on the file. The hashing algorithm program will spit out a value like so: 
 `d2a84f4b8b650937ec8f73cd8be2c74add5a911ba64df27458ed8229da804a26`
 
-We can then match this with the string of alpha numeric numbers that was provided by the publisher(). If they match then we know that the file we downloaded was the file that the publisher intended for us to receive. If it was different, malware could have been injected into the file in transit or it could be corrupt or the wrong file. There are several caveots that we need to watch out for. The first is that (like blah) there are different hashing algorithms that can be used. Here are some to name a few:
+We can then match this with the string of alpha numeric numbers that was provided by the publisher/company. If they match then we know that the file we downloaded was the file that the publisher intended for us to receive. If it was different, malware could have been injected into the file in transit, it could have been corrupted or the wrong file. There are several caveats that we need to watch out for. The first is there are different hashing algorithms that can be used. Here are some to name a few:
 * md5
 * sha1
 * sha256
 * sha512
 
-It is important to note that some of these algorithms are not longer considered secure/safe to use. Collisions have been found. That means that two different bits of data say `a` and `b` will equate to the same value. This is not good because if the data is even off by one (we can go more into this) bit the hash value should be different. This means that an attacked could craft a file with a piece of malware inside or inject some malware into a file(?) like file b but since there is a collision (clarify) it will have the same hash value as the file a. Therefore the user when they check the hash with the weekend algorithm will falsely believe that they have the software that the publisher intended them to have, when in fact they have the software with malware.
+It is important to note that some of these algorithms are not longer considered secure/safe to use. Collisions have been found. That means that two different pieces of data say `a` and `b` will equate to the same value. This is not good because if the data is even off by one (we can go more into this) bit the hash value should be different. This means that an attacker could craft a file with a piece of malware inside or inject some malware into a file, like file b but since there is a collision (clarify) it will have the same hash value as the file a. Therefore when the user checks the hash with a weekend algorithm, they will falsely believe that they have the software that the publisher intended them to have, when in fact they have the software with malware.
 All That being said **MD5** and **SHA1** are considered **insecure** (reference) (There are other algorithms that are insecure as well...)
 
 **Instead of the mentioned hashing algorithms above, you should do your best to use SHA256 or SHA512**
