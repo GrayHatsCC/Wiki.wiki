@@ -4,8 +4,11 @@ The purpose of this exercise is to get immediate exposure to Linux while creatin
 **If you're going to be creating a bootable USB right now. You should probably download the ISO, it can take a while. Remember to verify the hash once it's done downloading. See the integrity check section.** 
 https://www.kali.org/downloads/
 
+## Kali Linux
+Kali Linux is a free and open source (you can see the code) Linux distribution that comes with common hacking tools pre-installed. The power of Kali comes from being able to boot into the Operating System (OS) and have a myriad of tools at your finger tips in a mater of minutes.  
+
 ## More info
-The USB, Once it has Kali Linux burned onto it, will act as a portable hard drive. Plug it into any computer and enter into bios and select to boot of the USB instead of the current hard drive. You may have to change the boot order around (remember to change it back). When you boot into the USB if you try to save something it will be saved in RAM and not on the hard drive. You will need to enable persistence to actually store something on the USB. (https://docs.kali.org/kali-dojo/03-kali-linux-usb-persistence-encryption)
+Once the USB has Kali Linux burned onto it, will act as a portable hard drive. Plug it into any computer and enter into bios and select to boot of the USB instead of the current hard drive. You may have to change the boot order around (remember to change it back). When you boot into the USB if you try to save something it will be saved in RAM and not on the hard drive (USB). You will need to enable persistence to actually store data on the USB across reboots. (https://docs.kali.org/kali-dojo/03-kali-linux-usb-persistence-encryption)
 
 ## Action
 And so we begin...
