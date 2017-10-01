@@ -5,10 +5,10 @@ The purpose of this exercise is to get immediate exposure to Linux while creatin
 https://www.kali.org/downloads/
 
 ## Kali Linux
-Kali Linux is a free and open source (you can see the code) Linux distribution that comes with common hacking tools pre-installed. The power of Kali comes from being able to boot into the Operating System (OS) and have a myriad of tools at your finger tips in a mater of minutes.  
+Kali Linux is a free and open source (you can see the code) Linux distribution that comes with common hacking tools pre-installed. The power of Kali comes from being able to boot into the Operating System (OS) and have a myriad of tools at your finger tips in a matter of minutes.  
 
 ## More info
-Once the USB has Kali Linux burned onto it, will act as a portable hard drive. Plug it into any computer and enter into bios and select to boot of the USB instead of the current hard drive. You may have to change the boot order around (remember to change it back). When you boot into the USB if you try to save something it will be saved in RAM and not on the hard drive (USB). You will need to enable persistence to actually store data on the USB across reboots. (https://docs.kali.org/kali-dojo/03-kali-linux-usb-persistence-encryption)
+Once the USB has Kali Linux burned onto it, the USB will act as a portable hard drive. Plug it into any computer and enter into bios and select to boot of the USB instead of the current hard drive. You may have to change the boot order around (remember to change it back). When you boot into the USB if you try to save something it will be saved in RAM and not on the hard drive (USB). You will need to enable persistence to actually store data on the USB across reboots. (https://docs.kali.org/kali-dojo/03-kali-linux-usb-persistence-encryption)
 
 ## Action
 And so we begin...
@@ -34,8 +34,8 @@ We can then match this with the string of alpha numeric numbers that was provide
 * sha256
 * sha512
 
-It is important to note that some of these algorithms are not longer considered secure/safe to use. Collisions have been found. That means that two different pieces of data say `a` and `b` will equate to the same value. This is not good because if the data is even off by one (we can go more into this) bit the hash value should be different. This means that an attacker could craft a file with a piece of malware inside or inject some malware into a file, like file b but since there is a collision (clarify) it will have the same hash value as the file a. Therefore when the user checks the hash with a weekend algorithm, they will falsely believe that they have the software that the publisher intended them to have, when in fact they have the software with malware.
-All That being said **MD5** and **SHA1** are considered **insecure** (reference) (There are other algorithms that are insecure as well...)
+It is important to note that **some of these algorithms are no longer considered secure/safe to use**. Collisions have been found. That means that two *different* pieces of data say `A` and `B` will equate to the same value. This is not good because if the data is even off by one (we can go more into this) bit the hash value should be different. This means that an attacker could craft a file with a piece of malware inside or inject some malware into a file, like file B but since there is a collision it will have the same hash value as the file A. Therefore when the user checks the hash with a weekend algorithm, they will falsely believe that they have the software that the publisher intended them to have, when in fact they have the software with a touch malware.
+All That being said **MD5** and **SHA1** are considered **insecure** (There are other algorithms that are insecure as well...)
 
 **Instead of the mentioned hashing algorithms above, you should do your best to use SHA256 or SHA512**
 ### Checking your the hash value on Windows
@@ -46,12 +46,12 @@ Open PowerShell and execute the following command: `Get-FileHash {The name of th
 
 Make sure that the produced hash value matches the one provided on the website. **Make sure it's being served over https and NOT http**
 
-If the hashes match. Yay! If they don't delete the file and nuke your computer. jk just delete the file(?)
+If the hashes match. Yay! If they don't delete the file and nuke your computer. jk just delete the file.
 
 ## Check the Drive
 For the next step, insert the USB into the computer.
 For linux execute the command: `lsblk`
-There are drive and there are partitions. The partition(s) will be branching off from the drive and will have an additional number associated with them. We are looking for the the USB drive, not partition. Look for the one that is around the size of your USB.
+There are drives and there are partitions. The partition(s) will be branching off from the drive and will have an additional number associated with them. We are looking for the the USB drive, not partition. Look for the one that is around the size of your USB.
 **Do not execute**, but type the command 
 `dd if={the kali iso} of=/dev/{the drive name}`
 
